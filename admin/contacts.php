@@ -128,8 +128,10 @@ $contacts = $contactModel->getAll();
     <!-- Modal View Message -->
     <div id="messageModal" class="modal" style="display:none;">
         <div class="modal-content">
-            <span class="close" onclick="closeModal()">&times;</span>
-            <h2>Detail Pesan</h2>
+            <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:20px;">
+                <h2 style="margin:0;">Detail Pesan</h2>
+                <span class="close" onclick="closeModal()" style="position:static;">&times;</span>
+            </div>
             <div id="messageContent"></div>
         </div>
     </div>
@@ -139,28 +141,42 @@ $contacts = $contactModel->getAll();
         function viewMessage(contact) {
             const content = `
                 <div class="message-detail">
-                    <p><strong>Dari:</strong> ${contact.name}</p>
-                    <p><strong>Email:</strong> ${contact.email}</p>
-                    <p><strong>Tanggal:</strong> ${contact.created_at}</p>
-                    <hr>
-                    <p><strong>Pesan:</strong></p>
-                    <p>${contact.message}</p>
+                    <div class="form-group">
+                        <label>Dari</label>
+                        <div class="form-control" style="background: var(--white-color);">${contact.name}</div>
+                    </div>
+                    <div class="form-group">
+                        <label>Email</label>
+                        <div class="form-control" style="background: var(--white-color);">${contact.email}</div>
+                    </div>
+                    <div class="form-group">
+                        <label>Tanggal</label>
+                        <div class="form-control" style="background: var(--white-color);">${contact.created_at}</div>
+                    </div>
+                    <div class="form-group">
+                        <label>Pesan</label>
+                        <div class="form-control" style="background: var(--white-color); white-space: pre-wrap;">${contact.message}</div>
+                    </div>
                 </div>
             `;
             document.getElementById('messageContent').innerHTML = content;
-            document.getElementById('messageModal').style.display = 'block';
+            // Use flex to center modal per global modal CSS
+            document.getElementById('messageModal').style.display = 'flex';
         }
 
         function closeModal() {
             document.getElementById('messageModal').style.display = 'none';
         }
 
-        window.onclick = function(event) {
+        // Close when clicking on overlay
+        document.addEventListener('DOMContentLoaded', function() {
             const modal = document.getElementById('messageModal');
-            if (event.target == modal) {
-                modal.style.display = 'none';
-            }
-        }
+            modal.addEventListener('click', function(event) {
+                if (event.target === modal) {
+                    closeModal();
+                }
+            });
+        });
     </script>
 </body>
 </html>
