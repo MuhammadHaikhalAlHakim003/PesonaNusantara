@@ -82,7 +82,7 @@ require_once 'includes/functions.php';
                 <!-- Developer 2 -->
                 <div class="developer-card">
                     <div class="developer-image">
-                        <img src="assets/img/developer2.jpg" alt="Fahrel Ilham">
+                        <img src="assets/img/developer2.jpeg" alt="Fahrel Ilham">
                         <div class="developer-overlay">
                             <div class="developer-initial">FI</div>
                         </div>
@@ -93,23 +93,6 @@ require_once 'includes/functions.php';
                         <p class="developer-email">24091397024@mhs.unesa.ac.id</p>
                         <p class="developer-institution">Universitas Negeri Surabaya</p>
                         <p class="developer-desc">Bertanggung jawab atas desain interface, styling CSS profesional dengan gradient dan animasi smooth, serta pengembangan frontend menggunakan HTML5 dan JavaScript untuk interaksi dinamis yang responsif di semua perangkat.</p>
-                    </div>
-                </div>
-
-                <!-- Developer 3 -->
-                <div class="developer-card">
-                    <div class="developer-image">
-                        <img src="assets/img/developer3.jpg" alt="Arum Nisawati">
-                        <div class="developer-overlay">
-                            <div class="developer-initial">AN</div>
-                        </div>
-                    </div>
-                    <div class="developer-content">
-                        <h3>Arum Nisawati</h3>
-                        <p class="developer-role">Database & QA Developer</p>
-                        <p class="developer-email">24091397020@mhs.unesa.ac.id</p>
-                        <p class="developer-institution">Universitas Negeri Surabaya</p>
-                        <p class="developer-desc">Mengelola database architecture, optimasi query, dan testing untuk memastikan aplikasi berfungsi dengan sempurna. Fokus pada data integrity, security implementation, dan quality assurance untuk pengalaman pengguna terbaik.</p>
                     </div>
                 </div>
             </div>
